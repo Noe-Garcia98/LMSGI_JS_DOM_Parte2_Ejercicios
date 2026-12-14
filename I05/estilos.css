@@ -1,0 +1,10 @@
+/* CLASES PARA EL I01 e I04 */
+.seleccionada, .destacada {
+  background-color: #fff4b8;
+  border: 2px solid #795b00;
+}
+.tarea {
+  padding: 12px;
+  margin: 10px 0;
+}
+
