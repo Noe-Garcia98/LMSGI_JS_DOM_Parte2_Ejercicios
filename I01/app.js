@@ -11,3 +11,6 @@ function alternarSeleccion(){
     seleccionar.setAttribute("aria-pressed", String(activa));
 }
 seleccionar.addEventListener("click", alternarSeleccion);
+
+/* toggle() devuelve true si la clase se ha añadido y false si se ha eliminado.
+sirve para cambiar el area-pressed porque al cambiar el estado de la clase el area-pressed refleja ese cambio */
