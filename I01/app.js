@@ -9,6 +9,7 @@ function alternarSeleccion(){
     seleccionar.textContent = "Añadir a mi seleccion";
    }
     seleccionar.setAttribute("aria-pressed", String(activa));
+    console.log(activa);
 }
 seleccionar.addEventListener("click", alternarSeleccion);
 
