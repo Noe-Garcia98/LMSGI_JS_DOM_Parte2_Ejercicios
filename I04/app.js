@@ -33,7 +33,9 @@ quitar.addEventListener("click", quitarDestacados);
 
 function contains(){
     if (tareas[0] === destacarTodas){
-        
+        console.log("Primera destacada = true");
+    } else{
+        console.log("Primera destacada = false");
     }
 
 }
